@@ -1,0 +1,7 @@
+out/
+build/
+target/
+.gradle/
+*.class
+*.jar
+.DS_Store
